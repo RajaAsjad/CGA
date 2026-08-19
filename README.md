@@ -2,7 +2,7 @@
 
 Custom five-page site for client review. Built to the CGA Website Build Brief and Visual Style Guide. WordPress / Elementor comes after approval.
 
-**Live preview:** deploy URL after Vercel
+**Live preview:** https://cga-cincy.vercel.app
 **Repo:** https://github.com/RajaAsjad/CGA.git
 
 ## Pages
