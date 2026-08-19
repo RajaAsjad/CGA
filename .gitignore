@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.vercel
+.env
+.env.local
+*.log
+_extract.php
+_site_*.html
+_style_media
+_brief_media
+.DS_Store
