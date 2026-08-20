@@ -10,3 +10,5 @@ _site_*.html
 _style_media
 _brief_media
 .DS_Store
+
+.vercel

@@ -30,7 +30,6 @@ export default function WhereWeWorkPage() {
                   height={900}
                   style={{ width: "100%", height: "auto" }}
                 />
-                <figcaption>Placeholder photography until CGA supplies neighborhood images.</figcaption>
               </figure>
               <div className="place-copy">
                 <p className={`status ${place.statusTone}`}>

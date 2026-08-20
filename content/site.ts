@@ -91,6 +91,8 @@ export const offerings = [
     cta: "Learn more",
     ctaHref: "/neww-street",
     conversationHref: "/neww-street#contact",
+    image: "/images/site/events-img1.webp",
+    alt: "Neighbors gathered around a table, sharing a meal outdoors.",
   },
   {
     id: "training",
@@ -102,6 +104,8 @@ export const offerings = [
     cta: "See the calendar",
     ctaHref: "/training",
     conversationHref: "/training#forthcoming",
+    image: "/images/site/events-img4.webp",
+    alt: "People in a workshop and education setting.",
   },
   {
     id: "consulting",
@@ -113,6 +117,8 @@ export const offerings = [
     cta: "Start a conversation",
     ctaHref: "/?topic=consulting#contact",
     conversationHref: "/?topic=consulting#contact",
+    image: "/images/site/24.jpg",
+    alt: "A professional standing outside a civic building, ready for a conversation.",
   },
 ] as const;
 
@@ -214,8 +220,8 @@ export const whereWeWork = {
       name: "North College Hill",
       status: "Completed engagement",
       statusTone: "complete" as const,
-      image: "/images/nch.png",
-      alt: "Neighbors talking on a residential sidewalk in a Cincinnati neighborhood like North College Hill.",
+      image: "/images/site/ourwork-4.webp",
+      alt: "Aerial view of a residential neighborhood, from CGA’s existing site photography.",
       lede: "A completed NEWW Street Engagement in a small city at the crossroads of Hamilton County — walkable, central, and long defined by other people’s headlines.",
       body: [
         "North College Hill sits eighteen minutes from everywhere in the county, and still has to fight to be seen as more than a parking-lot story. CGA’s engagement there sat with people who were already doing the work of coming back together: MotioNCH, Journey Church, neighbors who walked across the street about a pile of leaves and ended up leading a housing committee.",
@@ -228,8 +234,8 @@ export const whereWeWork = {
       name: "Westwood",
       status: "In progress",
       statusTone: "progress" as const,
-      image: "/images/westwood.png",
-      alt: "A Cincinnati neighborhood commercial street with local storefronts and people walking, standing in for Westwood.",
+      image: "/images/site/ourwork-5.webp",
+      alt: "Downtown buildings against a bright sky, from CGA’s existing site photography.",
       lede: "An engagement underway, in collaboration with Westwood Works and Westwood First Presbyterian Church. Clearly in progress — not a finished case.",
       body: [
         "The Westwood Common Good Project is a simple idea: strong communities are built on strong relationships. Workshops explore community capital, housing, land, and renter equity. The real work is happening between neighbors who are building trust and the social capital needed to move Westwood forward together.",

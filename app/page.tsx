@@ -3,7 +3,6 @@ import { Suspense } from "react";
 import Button from "@/components/Button";
 import ContactForm from "@/components/ContactForm";
 import Offerings from "@/components/Offerings";
-import { Burst } from "@/components/Logo";
 import { home } from "@/content/site";
 
 export default function HomePage() {
@@ -19,9 +18,15 @@ export default function HomePage() {
               {home.hero.cta}
             </Button>
           </div>
-          <div className="hero-burst" aria-hidden="true">
-            <Burst size={280} />
-          </div>
+          <figure className="hero-photo">
+            <Image
+              src="/images/site/NewHomeBanner.png"
+              alt="A walkable mixed-use neighborhood plaza with people, shops, and planting."
+              width={1600}
+              height={1000}
+              priority
+            />
+          </figure>
         </div>
       </section>
 
@@ -38,15 +43,26 @@ export default function HomePage() {
           </div>
           <figure className="photo reveal">
             <Image
-              src="/images/gathering.png"
-              alt="Neighbors in conversation around tables in a Cincinnati community hall."
+              src="/images/site/aboutimg1.webp"
+              alt="Two people shaking hands in a bright community workspace."
               width={1200}
-              height={900}
+              height={1500}
               style={{ width: "100%", height: "auto" }}
             />
-            <figcaption>Conversation is the delivery system. Placeholder until CGA photography is supplied.</figcaption>
           </figure>
         </div>
+      </section>
+
+      <section className="bleed">
+        <figure className="photo">
+          <Image
+            src="/images/site/aboutwork-img.webp"
+            alt="A small group collaborating around a table in a sunlit room."
+            width={2000}
+            height={900}
+            style={{ width: "100%", height: "420px", objectFit: "cover" }}
+          />
+        </figure>
       </section>
 
       <section className="section section-cream">

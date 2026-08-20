@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Button from "./Button";
 import { offerings } from "@/content/site";
 
@@ -19,6 +20,11 @@ export default function Offerings({
       <div className="offer-grid">
         {offerings.map((item) => (
           <article className="offer" key={item.id}>
+            {"image" in item && item.image ? (
+              <figure className="offer-photo">
+                <Image src={item.image} alt={item.alt} width={800} height={500} />
+              </figure>
+            ) : null}
             <p className="offer-index">CGA offering</p>
             <h3>{item.name}</h3>
             <p>{item.summary}</p>
